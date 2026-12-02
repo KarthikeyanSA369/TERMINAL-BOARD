@@ -15,7 +15,6 @@
 </p>
 
 <p align="center">
->
 
 <p align="center">
   <img src="https://img.shields.io/badge/Platform-Windows%2010%20%7C%20Windows%2011-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Platform: Windows" />
