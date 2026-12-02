@@ -10,13 +10,12 @@
 <p align="center">
   <strong>Developed by</strong><br>
   <a href="https://github.com/KarthikeyanSA369">Karthikeyan S A</a> ·
-  <a href="https://github.com/GitHubUsername">Mohandass G</a> ·
-  <a href="https://github.com/GitHubUsername">Jassim A</a>
+  <a href="https://github.com/mohandass-g">Mohandass G</a> ·
+  <a href="https://github.com/jassiminfo">Jassim A</a>
 </p>
 
 <p align="center">
-  <sub>Project Maintainer: Karthikeyan S A | Collaborators: Mohandass G, Jassim A</sub>
-</p>
+>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Platform-Windows%2010%20%7C%20Windows%2011-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Platform: Windows" />
